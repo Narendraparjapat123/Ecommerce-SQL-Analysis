@@ -89,7 +89,7 @@ The dataset includes:
 
 ## 📸 Dashboard Preview
 
-"C:\Users\Narendra Kumar\OneDrive\Pictures\Screenshots\Ecommerce-SQL-Analysis\Sales-Dashboard.png"
+![Sales Analysis](https://github.com/Narendraparjapat123/Ecommerce-SQL-Analysis/blob/main/Sales-Dashboard.png?raw=true)
 
 ---
 
